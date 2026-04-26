@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    background-image: url(audi1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+.container img{
+    display: none;
+}
+.box2{
+    width:370px;
+    height:400px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    align-items: flex-end;
+    padding: 10px;
+    font-weight: bolder;
+    color:white;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content:flex-end;
+  
+
+}
+@media(max-width:700px)  {
+    body{
+        background:linear-gradient(to right bottom, black,rgb(205, 18, 18),rgb(18, 8, 57));
+         height:100vh;
+         display: flex;
+         justify-content: center;
+    }
+    .box1{
+        padding-top: 5px;
+        width:100%;
+        height: 30%;
+        padding: 5px;
+
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+    }
+    .box2{
+        padding-top: 20px;
+        width:100%;
+        height: 70%;
+        display: flex;
+        justify-content: flex-start;
+        text-align: left;
+        
+        font-size: large;
+        font-family: 'Times New Roman', Times, serif;
+       
+    }
+    .box1 img{
+        height:100%;
+        width:100%;
+        background-size: cover;
+        display: block;
+
+    }
+    p{
+        font-size: 35px;
+        padding: 20px;
+        font-weight: 400;
+    }
+    h1{
+        font-size: 50px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        font-weight: bolder;
+        color: black;
+        padding: 10px;
+    }
+}
